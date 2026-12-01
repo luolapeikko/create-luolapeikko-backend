@@ -225,7 +225,7 @@ importers:
     dependencies:
       encore.dev:
         specifier: ^1.58.8
-        version: 1.58.8
+        version: 1.58.10
     devDependencies:
       '@types/node':
         specifier: ^22.20.5
@@ -1230,8 +1230,8 @@ packages:
     resolution: {integrity: sha512-Q0n9HRi4m6JuGIV1eFlmvJB7ZEVxu93IrMyiMsGC0lrMJMWzRgx6WGquyfQgZVb31vhGgXnfmPNNXmxnOkRBrg==}
     engines: {node: '>= 0.8'}
 
-  encore.dev@1.58.8:
-    resolution: {integrity: sha512-tay5Hh+26vbZI1NXnIPzWErMnvspBUiFIro2LUHuiEvlQK+S9GhBV6qHWbX0A5mQhmXw3GijDplsxF7HX9hWLA==}
+  encore.dev@1.58.10:
+    resolution: {integrity: sha512-zNz3+7cotj2lkih4Dc2NdLTRTNQztAOOGgpt+/YjRashd+CN+cZ8+6qB9m1abh1rAjVVx2yWMD+PR3z2QhWplA==}
     engines: {node: '>=18.0.0'}
 
   es-define-property@1.0.1:
@@ -2622,7 +2622,7 @@ snapshots:
 
   encodeurl@2.0.0: {}
 
-  encore.dev@1.58.8: {}
+  encore.dev@1.58.10: {}
 
   es-define-property@1.0.1: {}
 
