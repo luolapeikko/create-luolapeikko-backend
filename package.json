@@ -44,13 +44,13 @@
   "license": "ISC",
   "repository": "github:luolapeikko/create-luolapeikko-backend",
   "devDependencies": {
-    "@biomejs/biome": "^2.5.15",
-    "@tsconfig/node24": "^24.0.5",
+    "@biomejs/biome": "^2.6.9",
+    "@tsconfig/node24": "^24.0.6",
     "@types/cross-spawn": "6.0.6",
     "@types/minimist": "^1.2.5",
-    "@types/node": "^24.19.2",
+    "@types/node": "^24.19.4",
     "@types/prompts": "^2.4.9",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^8.0.0",
     "express-starter": "file:template-express",
     "express-websocket-starter": "file:template-express-websocket",
     "fastify-starter": "file:template-fastify",
@@ -58,10 +58,10 @@
     "minimist": "^1.2.8",
     "picocolors": "1.1.1",
     "prompts": "^2.4.2",
-    "tsdown": "^0.23.1",
+    "tsdown": "^0.23.7",
     "tslib": "^2.9.1",
-    "vite": "^8.3.4",
-    "vitest": "^5.0.5"
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@12.8.1+sha512.f64ba907507f5ceafe06c8d38e6052d0179444580ec1279ddd5bfc11cb48aa8a2644b66598e07e761da84872a9fc57d5f902b87fa49d024198d558612aabbe45"
 }
